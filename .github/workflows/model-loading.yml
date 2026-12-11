@@ -197,7 +197,7 @@ jobs:
     timeout-minutes: 30
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 1
       matrix:
         rep: ${{ fromJSON(needs.plan.outputs.reps) }}
     steps:
@@ -376,7 +376,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 1
       matrix:
         rep: ${{ fromJSON(needs.plan.outputs.reps) }}
     steps:
@@ -448,7 +448,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 1
       matrix:
         rep: ${{ fromJSON(needs.plan.outputs.reps) }}
     steps:
